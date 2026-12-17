@@ -1,5 +1,5524 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 23065,
+      "end_time": 27769,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Su nombre por favor"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "c5a3a5df-e94f-4667-8d5f-d2c07e2490ee"
+    },
+    {
+      "start_time": 27789,
+      "end_time": 29430,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Alcira López de López"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "52b240dd-022c-474e-a09b-3e8a3b19c058"
+    },
+    {
+      "start_time": 29470,
+      "end_time": 39018,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Alcira López de López pertenece a una comunidad de alfareros que en los alrededores de Mina Clavero mantiene viva la tradición alfarera en Córdoba"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "f1c4bb53-d920-4bd7-84f6-ab82b9a33e39"
+    },
+    {
+      "start_time": 39058,
+      "end_time": 49267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los orígenes de esta artesanía que se ha ido transmitiendo de generación en generación se remontan a nuestro pasado indígena si bien sufrió el impacto de la conquista hispánica"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "768e00ca-5c9b-41ad-981c-2dde9cfb319f"
+    },
+    {
+      "start_time": 54908,
+      "end_time": 3834,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los caracteres indígenas se mantuvieron bien marcados en la técnica de fabricación empleada por las viejas oyeras de quienes se aprendió y heredó el oficio"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "214e1e33-d704-4fbb-bad9-8da0817e7e47"
+    },
+    {
+      "start_time": 3854,
+      "end_time": 8097,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Dónde prendió el oficio Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "00445705-ac82-413f-95c5-a1c74bd27312"
+    },
+    {
+      "start_time": 8157,
+      "end_time": 11999,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Acá no más con mi mamá"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "61eb7049-2e1e-4363-9777-16abee397530"
+    },
+    {
+      "start_time": 12019,
+      "end_time": 12359,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo empezó?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "633921a0-9f11-4ca7-90c1-60ab3c2dc140"
+    },
+    {
+      "start_time": 13000,
+      "end_time": 16362,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y mire tanto era la falta que me hacían tantas cosas que yo empecé por hacerla"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "d9ee4205-8085-45d2-b951-945d1bdec0d7"
+    },
+    {
+      "start_time": 17183,
+      "end_time": 20465,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Primero las ollas de mazamorra después los cántaros y el bracero"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "2755e5c5-0b1f-4d19-a545-787b3c216c25"
+    },
+    {
+      "start_time": 21486,
+      "end_time": 23567,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No tenía dónde ponerla a pava y me puse a hacerlo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "d6a2a44b-9123-4fb8-9f61-983c388d37dc"
+    },
+    {
+      "start_time": 24445,
+      "end_time": 26026,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me salió alto como una campana"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "8d1c13f8-9e36-4ad2-8671-bb487d04dcb6"
+    },
+    {
+      "start_time": 26907,
+      "end_time": 27928,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Luego lo fui mejorando"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "67139efd-624b-4a51-85e4-a956ac193144"
+    },
+    {
+      "start_time": 28808,
+      "end_time": 30370,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Una misma se da cuenta como puede ser"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "ec6cae3c-15f9-4161-ac55-fb9cc977808b"
+    },
+    {
+      "start_time": 30390,
+      "end_time": 34253,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Las cabras y las tortugas las copian de alguna parte?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "e702f13d-5621-4a4b-bc83-fd5c255f8c10"
+    },
+    {
+      "start_time": 34953,
+      "end_time": 36274,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No no idea mía nomás"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "92be885d-0681-47c1-8004-139c10a88faf"
+    },
+    {
+      "start_time": 36294,
+      "end_time": 37575,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Pero aquí hay tortugas?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "4c2146e8-8e8d-4c16-a2bb-286a17e575e6"
+    },
+    {
+      "start_time": 38156,
+      "end_time": 39216,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No yo nunca las vi"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "5c0949ad-8333-4948-9385-e8f4e8e28fbb"
+    },
+    {
+      "start_time": 40297,
+      "end_time": 41338,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De la cabeza mía nomás"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "84f293a2-fee9-4f87-8315-219766943d37"
+    },
+    {
+      "start_time": 41919,
+      "end_time": 43520,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo me di cuenta como son las tortugas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "40c31ef1-e72a-45f0-a0e7-06e651af06a2"
+    },
+    {
+      "start_time": 50645,
+      "end_time": 52707,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Quiénes le ayudan en la casa con las cerámicas?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "b9bd01e8-fc44-41c8-ae3b-dc4b1f94ec5b"
+    },
+    {
+      "start_time": 53310,
+      "end_time": 56192,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me ayuda a mi marido y son cinco chicos que hay ahora"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "d1d4dab1-18c4-4206-8805-ec5f523ef620"
+    },
+    {
+      "start_time": 56692,
+      "end_time": 57813,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todos tienen que ayudar"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "ca891843-3a35-4812-ae6c-12bac14ef145"
+    },
+    {
+      "start_time": 59414,
+      "end_time": 995,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Les alcanza para vivir Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "63c97246-7043-4f32-9d5a-959375c64322"
+    },
+    {
+      "start_time": 1936,
+      "end_time": 3096,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y más o menos señora"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "2218ee4b-eb61-405d-8e0b-150bf5115497"
+    },
+    {
+      "start_time": 3637,
+      "end_time": 6839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ahora con la vida tan cara usted sabe que vamos ahí nomás"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "8087c84f-134f-4574-8bfb-15e682ee6f61"
+    },
+    {
+      "start_time": 7719,
+      "end_time": 9140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Por la razón de la carura ¿vio?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "7f3c6243-c917-43cd-ae67-a29f4f183334"
+    },
+    {
+      "start_time": 9901,
+      "end_time": 14203,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todo tan caro y la cerámica se puede decir es poco lo que adelanta"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "ba39dc80-1eb8-46ca-a2e0-5838859988a6"
+    },
+    {
+      "start_time": 14283,
+      "end_time": 16104,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿De dónde sacan la arcilla?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "468d60cc-3cce-48a2-b003-bfe933bdf277"
+    },
+    {
+      "start_time": 22702,
+      "end_time": 29227,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me la trae a mi marido a caballo de un barranco a dos kilómetros abajo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "04e1eec4-b49b-4282-a116-f4aa0ec6630f"
+    },
+    {
+      "start_time": 29407,
+      "end_time": 37413,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De paso lo acerca al chico al camino"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "e9134777-7203-45c7-a88d-4ebb90927d50"
+    },
+    {
+      "start_time": 40315,
+      "end_time": 42777,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Allí tenemos una mesita para vender a los turistas que pasan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "90a7db7b-2edd-45eb-b124-610bdb9952a4"
+    },
+    {
+      "start_time": 42797,
+      "end_time": 44098,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Y pasan seguido?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "ff86ae98-1d36-439e-8911-dbd32d67174e"
+    },
+    {
+      "start_time": 45059,
+      "end_time": 47761,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y más o menos señora en verano más que en invierno"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "82af85b7-36d3-4d79-86a7-554daeccae54"
+    },
+    {
+      "start_time": 57107,
+      "end_time": 58748,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Díganme Alcira ¿cómo elige en la greda?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "4dbff50b-18e8-4a76-ab04-638544003b17"
+    },
+    {
+      "start_time": 58768,
+      "end_time": 1109,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y mi marido él sabe"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "6b445258-e087-4b63-b162-9929ce3aca7e"
+    },
+    {
+      "start_time": 1850,
+      "end_time": 5512,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tiene que ser negra y lisa la más fuerte y la que se revienta"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "a8a90c8a-7d79-453c-b41d-8cec24b53b6e"
+    },
+    {
+      "start_time": 6052,
+      "end_time": 7093,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Al quemarla explota"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "102f366a-d5a1-49de-9564-75c65aa4a65b"
+    },
+    {
+      "start_time": 8053,
+      "end_time": 14157,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Y después? Y después hay que traerla para las casas y molerla para deshacer los terrones grandes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "b55cb77c-131c-495f-a279-b50fc8f754ca"
+    },
+    {
+      "start_time": 14717,
+      "end_time": 15918,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para la tierra áspera ¿no?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "1645ec6b-e751-4ffc-a541-3620b7d79c30"
+    },
+    {
+      "start_time": 18679,
+      "end_time": 23162,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De ahí se pone a remojar en cántaro en balde con agua o en una cacerola"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "49835476-c7b1-47a4-bf0c-dedb1f54e7f7"
+    },
+    {
+      "start_time": 26465,
+      "end_time": 28586,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Se disuelve sola o se la ayuda con la mano"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "e2916ee2-85cb-411e-b48b-532bc6765132"
+    },
+    {
+      "start_time": 29546,
+      "end_time": 32407,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Luego hay que colarla para sacar la arena en las piedritas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "1216ca93-c060-4369-ac7f-c2c06cf3b78e"
+    },
+    {
+      "start_time": 32427,
+      "end_time": 38729,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Dónde la guarda después que la ha colado?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "d177e61a-f0ab-4a19-b012-2c2910b47101"
+    },
+    {
+      "start_time": 39970,
+      "end_time": 42971,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La tengo que guardar en cántaros y taparla bien amasada"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "22d20d30-9325-4693-8d73-5a6b0479868a"
+    },
+    {
+      "start_time": 43911,
+      "end_time": 46372,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y la guardo amasada como amasada para hacer el pan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "9b8b3938-5e80-4cd4-8638-d3c9c2e2998f"
+    },
+    {
+      "start_time": 35654,
+      "end_time": 38615,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cuánto tarda en formar una cabrita?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "5415427e-3607-4417-b732-aaf32648c4c4"
+    },
+    {
+      "start_time": 38635,
+      "end_time": 39795,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Qué? ¿Para formarla?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "69e1860b-7a79-40b3-aa29-1b46e04c0c6c"
+    },
+    {
+      "start_time": 40515,
+      "end_time": 42636,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Antes de media hora ya está una cabra formada"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "9d10d79b-9085-4d0c-9f8b-0ae610c206c6"
+    },
+    {
+      "start_time": 43736,
+      "end_time": 45657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En cambio las ollas y jarras tardan más"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "6a07c51c-3b75-48dd-a040-e395efa81806"
+    },
+    {
+      "start_time": 46497,
+      "end_time": 48778,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hay que irles agregándo la simpa al virque"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "6b20c719-1345-4d5e-9476-61eeda251a7b"
+    },
+    {
+      "start_time": 49358,
+      "end_time": 50218,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Eso lleva tiempo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "aca3273b-d7c3-4437-baa8-adf1551ae801"
+    },
+    {
+      "start_time": 58340,
+      "end_time": 60361,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿A usted le gusta que otros aprendan su trabajo?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "1a911d7e-3cdb-4bc5-a4ab-8dc496a06627"
+    },
+    {
+      "start_time": 1621,
+      "end_time": 3442,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y a mí me gusta que aprendan igual que yo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "7055ccfc-5b35-444f-b5a3-2b140fd9a9c3"
+    },
+    {
+      "start_time": 4282,
+      "end_time": 5782,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "que aprendan para ganarse el pan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "5bdbee4b-4f08-4cc4-a053-29ad4b02d801"
+    },
+    {
+      "start_time": 6842,
+      "end_time": 9643,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Si me preguntan cómo hago ya les digo cómo hago y todo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "96cc44d8-73c4-45a8-981c-9f6cf1bf62e7"
+    },
+    {
+      "start_time": 9663,
+      "end_time": 13184,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Se copian entre ustedes?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "285fd566-3a31-439d-ba98-249a2bab53c8"
+    },
+    {
+      "start_time": 13804,
+      "end_time": 18485,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No las cosas que hace mi hermana yo nunca las hice porque no me fijaba bien"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "4c0c8233-fa5b-4c7a-8fcc-b1c82d516bd2"
+    },
+    {
+      "start_time": 19125,
+      "end_time": 28066,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Si me fijo bien tengo memoria y las hago"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "883bbedb-1c89-4b70-a70a-612cb8b10d9d"
+    },
+    {
+      "start_time": 28146,
+      "end_time": 31447,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y después de formadas hay que ponerlas a orear"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "31f83f80-11ef-49c6-9231-1da8c3254865"
+    },
+    {
+      "start_time": 32183,
+      "end_time": 36127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Se las deja de un día para el otro para que estén en condiciones de ser arregladas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "e866df8a-a2d5-4895-820f-60b541f2587a"
+    },
+    {
+      "start_time": 36147,
+      "end_time": 37988,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Con qué las arreglas Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "678f10ed-17ea-449b-8d84-f3197a97adbe"
+    },
+    {
+      "start_time": 38409,
+      "end_time": 39310,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Con las herramientas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "987ed8d2-791c-4251-9348-8bba81ed0cd8"
+    },
+    {
+      "start_time": 39430,
+      "end_time": 43413,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tengo un cuchillo y una cucharita un fierrito para sacar el barro y un huesito"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alfareria artesanal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identidad indigena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transmision intergeneracional del oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Alcira Lopez de Lopez"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mina Clavero"
+        }
+      ],
+      "uuid": "aef06066-ac9b-477e-b882-862740c945d7"
+    },
+    {
+      "start_time": 5205,
+      "end_time": 6437,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo lo suelen llamar a ustedes?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "9fdb1390-817d-4039-92d7-1ea140354d49"
+    },
+    {
+      "start_time": 7457,
+      "end_time": 8259,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Ceramiqueros será?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "50b04e3f-1daf-4f69-a42c-aeaa740a2d3f"
+    },
+    {
+      "start_time": 8919,
+      "end_time": 9780,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sí ceramiqueros"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "55922c0a-0437-40a4-a490-6759e5de1162"
+    },
+    {
+      "start_time": 12028,
+      "end_time": 13808,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Quiénes son los ceramiqueros más antiguos?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "e887c5d3-4ab1-4238-8b2e-57467bddf752"
+    },
+    {
+      "start_time": 14849,
+      "end_time": 18629,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De los más viejos quedó doña Manuela Ortega que vive para allá arriba"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "ed34b863-c8a4-48b3-92fa-e6bbec7d7dba"
+    },
+    {
+      "start_time": 19510,
+      "end_time": 22430,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero bueno ya sabe dice que esto viene de los indios"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "6cc902be-6128-4836-9344-e04c3aaef2f3"
+    },
+    {
+      "start_time": 2602,
+      "end_time": 6065,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Y estas piedritas Alcira? Son las que usamos para pulir"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "1567e3db-2e81-4e97-a0d2-c4a0afa076ad"
+    },
+    {
+      "start_time": 6085,
+      "end_time": 9427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿De dónde las traen?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "93e05e5e-64c5-475c-8d99-047d134c96fe"
+    },
+    {
+      "start_time": 10247,
+      "end_time": 13450,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Del río Hondo ese que queda bajando la cuesta ¿vió?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "13877872-8034-4496-a687-4bca939236b1"
+    },
+    {
+      "start_time": 13990,
+      "end_time": 14870,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Y cómo las llaman?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "277e9004-b88a-46ba-84b8-5a1f8416facb"
+    },
+    {
+      "start_time": 15711,
+      "end_time": 21275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y piedritas lustras le decimos nosotros son blancas y finitas de distintas formas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "53df7a54-de31-46cb-95de-2548d080a382"
+    },
+    {
+      "start_time": 22215,
+      "end_time": 25518,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Unas finas para las orejas y otra más ancha para las fuentes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "2fec6974-0abd-4f33-9486-1dce35eb08b2"
+    },
+    {
+      "start_time": 25538,
+      "end_time": 26138,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y así"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "b9cb1583-bc7b-40c9-af3a-6a2fb90859a5"
+    },
+    {
+      "start_time": 28651,
+      "end_time": 30012,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cuánto les duran esas piedras?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "ee072f0e-f64b-4302-be3b-0309ed4de4a1"
+    },
+    {
+      "start_time": 31293,
+      "end_time": 35275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh hace años de que empecé a hacer cerámica que las tengo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "2a39e598-a002-4e84-bbe4-d09992f39f8f"
+    },
+    {
+      "start_time": 35295,
+      "end_time": 36315,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Las que no he perdido ¿no?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "d528b02a-0e05-438d-9bc1-199e8da9a628"
+    },
+    {
+      "start_time": 37176,
+      "end_time": 38817,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Las que no las pierda las cuido"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "0e806afd-f802-4696-8606-68c44184fc18"
+    },
+    {
+      "start_time": 43837,
+      "end_time": 46581,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Qué es lo que más le gusta hacer Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "c1b00708-65bf-47ec-a650-f8039e572e3c"
+    },
+    {
+      "start_time": 47242,
+      "end_time": 47862,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La fuente"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "0d8b2b0f-7bc7-4494-8bf8-cdb4a07e3e7c"
+    },
+    {
+      "start_time": 48783,
+      "end_time": 49903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me cuesta los animales"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "c2765ca8-f91e-41b1-aeef-3ab5971d0890"
+    },
+    {
+      "start_time": 50224,
+      "end_time": 52685,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los chicos los hacen mejor"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "6452f39f-1b43-466d-a721-911cd1410d75"
+    },
+    {
+      "start_time": 53305,
+      "end_time": 54986,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Por qué le gusta más?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "2fa0bedc-c5b2-4a40-b78a-31f1678d74f9"
+    },
+    {
+      "start_time": 55046,
+      "end_time": 55867,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque es más fácil"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "d979a430-5c03-4ed0-b6b5-c1ccddf932dc"
+    },
+    {
+      "start_time": 8591,
+      "end_time": 14074,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Le gusta variar Alcira los motivos?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "032d1df7-4717-4eaf-b2c6-1258fdcc8229"
+    },
+    {
+      "start_time": 14094,
+      "end_time": 15435,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me gusta cambiar"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "3f1eb3c1-91da-4deb-9061-c57f18ce3af3"
+    },
+    {
+      "start_time": 15455,
+      "end_time": 17716,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Muchas cosas iguales pueden creer que es a molde"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "a6a19465-f8ce-4f44-9cfa-caefc8ec3a4b"
+    },
+    {
+      "start_time": 20617,
+      "end_time": 25940,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En cambio para Oviedo la utilización de este viejo molde es una ayuda para acelerar la tarea"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "e293b06d-4d2d-4807-98c7-3337ab45f7ef"
+    },
+    {
+      "start_time": 32783,
+      "end_time": 37846,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sin embargo la utilización de moldes presupone una nueva etapa la de la industria"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "49222dc3-060c-442a-a28b-cf2c601fa7de"
+    },
+    {
+      "start_time": 39480,
+      "end_time": 45500,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Rafael Pino viejo alfarero de la zona ha llevado su artesanía hacia una etapa de producción en serie"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "a2a68c88-a7dd-4480-99ab-3890d52afa74"
+    },
+    {
+      "start_time": 32460,
+      "end_time": 19342,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿En qué época trabajan ustedes en la cerámica Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "f10a1f4f-b7ec-4a2e-8c69-b4aabbcc7b16"
+    },
+    {
+      "start_time": 36422,
+      "end_time": 20902,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En invierno más que en verano"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "d6f85625-260c-4a8e-9f87-91256c9af13b"
+    },
+    {
+      "start_time": 40372,
+      "end_time": 46938,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque en verano muchos se van a trabajar a los hoteles en el lavado de cocineros y en otras cosas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "0a1b1c1b-cf7e-43de-9417-fbb8b862f8c7"
+    },
+    {
+      "start_time": 48219,
+      "end_time": 49741,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hay que aprovechar cuando hay trabajo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "a2e8850a-a613-4fbf-b25a-c38dea80044d"
+    },
+    {
+      "start_time": 50882,
+      "end_time": 56267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero usted sabe en esto de la cerámica yo gano pero hacer un trabajo que se sufre"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "161b0278-5c70-4f0f-8168-8deb06234711"
+    },
+    {
+      "start_time": 57829,
+      "end_time": 1152,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En invierno tenemos tiempo pero se escarcha la tierra"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "5d22ed11-0fbb-4a64-aad4-96829b37a29d"
+    },
+    {
+      "start_time": 2513,
+      "end_time": 4535,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo la tengo guardada pero se escarcha lo mismo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "b45d122c-3ad8-45d2-9369-3063810402e6"
+    },
+    {
+      "start_time": 43064,
+      "end_time": 44805,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿En qué lugar prefieres quemar Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "5019f218-da56-4666-b5bf-d30f7bdb02cb"
+    },
+    {
+      "start_time": 44825,
+      "end_time": 47287,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo hace usted para elegir el sitio de la quema?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "9dff113c-63a1-4160-b1a1-3f027fa265e7"
+    },
+    {
+      "start_time": 47307,
+      "end_time": 52291,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y cómo hacer quemo en un reparo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "5cec8e0f-2469-4f4a-a9e7-e3a1d7797d4a"
+    },
+    {
+      "start_time": 52351,
+      "end_time": 57175,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A veces se quemar en la cocina a veces por ahí en un reparito lejos del viento"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "b5cb429f-be1c-4e9a-8254-91dd25216d0c"
+    },
+    {
+      "start_time": 58115,
+      "end_time": 60537,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque si hace viento se revientan todas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramiqueros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pulido de la ceramica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cuidado de herramientas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "condiciones de trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manuela Ortega"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rafael Pino"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Rio Hondo"
+        }
+      ],
+      "uuid": "4b3abcd9-8051-4a56-821a-9937d85f1bc4"
+    },
+    {
+      "start_time": 5617,
+      "end_time": 7182,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Cómo prepara la quemada Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "48e2906f-2711-460e-afe7-4f7288cf1d61"
+    },
+    {
+      "start_time": 8683,
+      "end_time": 9744,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Primero en el fogón"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "892ae329-88b7-4f93-9abb-21a6237e9f81"
+    },
+    {
+      "start_time": 11210,
+      "end_time": 15653,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Después tengo que poner abajo la camada de guano vaca una camada bien grande"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "3084b420-b8d3-4634-8a49-1b3efeb4cec6"
+    },
+    {
+      "start_time": 18595,
+      "end_time": 23939,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Poner la cerámica ahí taparla con otra camada de guano vaca bien seco"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "f56d0b2c-179e-4097-8296-c2e09ffb3d37"
+    },
+    {
+      "start_time": 25360,
+      "end_time": 30404,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ahí sí entonces que están tapadas les arrimo unas brazas para ponerle fuego"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "5838a3a0-437d-4b53-a02b-1255a121dfe3"
+    },
+    {
+      "start_time": 46158,
+      "end_time": 48240,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A veces se rompen algunas se parten"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "d430d9a7-a30e-474b-8e04-8d9be4b7811e"
+    },
+    {
+      "start_time": 49040,
+      "end_time": 50521,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Por qué cree que pasa eso?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "267518fe-163a-44c9-a384-3840c268a690"
+    },
+    {
+      "start_time": 51922,
+      "end_time": 53924,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y porque a veces la tierra es muy fuerte"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "6c2007c2-f248-4df9-8c62-54456a0bac91"
+    },
+    {
+      "start_time": 55045,
+      "end_time": 57326,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Un poco porque vienen con vetas y explotan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "571e050b-24ff-45d6-b1b8-adc7337db63d"
+    },
+    {
+      "start_time": 58327,
+      "end_time": 1089,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y también porque nos apuramos a quemarlas para venderlas"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "15625d9d-e0ae-4553-b597-9d92064584d3"
+    },
+    {
+      "start_time": 2370,
+      "end_time": 6213,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Una vez lista les quedan coloradas ¿qué hacen para que les queden así?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "51d94188-360b-4174-b7e6-363d33b6137b"
+    },
+    {
+      "start_time": 7493,
+      "end_time": 11236,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Las dejamos hasta que se apague el fuego que se enfríen no más y la ceniza"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "637bb0d2-f22d-4e74-9e7c-5d8b13fab534"
+    },
+    {
+      "start_time": 12537,
+      "end_time": 13618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Y para que queden negras?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "d996c1b0-cb24-47fa-8a48-3ff8a01a3ead"
+    },
+    {
+      "start_time": 14805,
+      "end_time": 17646,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A esa hay que amarlas utilizando guano-caballo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "57a0b4c4-3788-4dc1-8e2a-0701259911d5"
+    },
+    {
+      "start_time": 18346,
+      "end_time": 21606,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que usted lo muele y se hace como polvo bien deshecho"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "d7bcc87a-8556-488c-89f2-2b2010d81ced"
+    },
+    {
+      "start_time": 22867,
+      "end_time": 26648,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Meterlas ahí e irlas moviendo para que no se prenda el guano-caballo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "0fb9cc4d-a004-4a41-8faf-daffc317c33d"
+    },
+    {
+      "start_time": 27608,
+      "end_time": 28948,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque no tiene que hacer llama"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "f8dd5e08-b0b6-4251-9c18-f157f5a60d22"
+    },
+    {
+      "start_time": 46500,
+      "end_time": 24523,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Le rinde su trabajo Alcira?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "5146cc35-d2c8-4938-8f07-7c2175099fa9"
+    },
+    {
+      "start_time": 49790,
+      "end_time": 51872,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He criado 11 hijos con este trabajo"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "cf8d455d-2b15-4d37-9661-27ad74b83c7f"
+    },
+    {
+      "start_time": 52652,
+      "end_time": 55134,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo era lavandera antes pero desatendí a los hijos"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "fe015a95-b983-46ee-80ea-36a7a80b80be"
+    },
+    {
+      "start_time": 55155,
+      "end_time": 58117,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Se siente feliz cuando trabaja?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "7f923245-09f3-4030-a0c2-39069b7cddfc"
+    },
+    {
+      "start_time": 58137,
+      "end_time": 60839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "¿Qué tengo que decir yo ahora?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "52703777-83ed-42ea-bb6b-b27b7f0a19b0"
+    },
+    {
+      "start_time": 1760,
+      "end_time": 2801,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y diga lo que sientes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "e26e6a5d-2e92-415e-9432-19964d043b9c"
+    },
+    {
+      "start_time": 4042,
+      "end_time": 6123,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y sí no me canso nunca"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "24cdecb0-92a1-426d-b7eb-188a1cc9d7d3"
+    },
+    {
+      "start_time": 6684,
+      "end_time": 7965,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Salvo cuando estoy enferma"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "faaf64d3-f711-4ff2-bcdd-ccf002843991"
+    },
+    {
+      "start_time": 8806,
+      "end_time": 10927,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me afectan los riñones por la humedad de la tierra"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "4149c0f7-73e6-4e3a-b59f-973ec236373f"
+    },
+    {
+      "start_time": 11788,
+      "end_time": 14090,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ya me lo han prohibido pero si no hay otra cosa que hacer"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "6b9d363b-d0f9-4af8-8308-898286b4fdfc"
+    },
+    {
+      "start_time": 23140,
+      "end_time": 24140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y dígame Alcira ¿usted cree que la vamos a ayudar con esta película?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "fd1a07f1-2c2c-43cf-8a6a-839438394105"
+    },
+    {
+      "start_time": 25483,
+      "end_time": 25564,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y tal vez nos ayudarían pero hasta ahora no nos ayudó nadie"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "preparacion de la quemada"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "guano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rotura de piezas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ceramica colorada y negra"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crianza de hijos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gusto por el oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "falta de ayuda"
+        }
+      ],
+      "uuid": "37529c37-a40f-4791-a653-660dfbb4b956"
+    }
+  ],
   "set": "Default",
   "event_id": "e5e5695e-bced-440e-aea0-eac2ac251c99",
   "source_id": "43ee7673-4339-4229-bee3-1fd0d2d7caa9"
